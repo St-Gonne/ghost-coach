@@ -11,9 +11,10 @@ the constraints, test with synthetic inputs, and record what failed. ChatGPT,
 Replit's agent and Claude helped with implementation. The phase review and known
 limitations below describe the published baseline; this is not an active release.
 Codex prepared the docs-only scope update in [PR #1](https://github.com/St-Gonne/ghost-coach/pull/1).
-It later verified the checks for Dependabot's grouped dependency update in
-[PR #3](https://github.com/St-Gonne/ghost-coach/pull/3) before that PR merged;
-the dependency changes were authored by Dependabot.
+It later verified the checks for Dependabot's grouped dependency updates in
+[PR #3](https://github.com/St-Gonne/ghost-coach/pull/3) and
+[PR #6](https://github.com/St-Gonne/ghost-coach/pull/6) before they merged;
+Dependabot authored both dependency changes.
 
 Ghost Coach is a personal movement-planning prototype. Phase 1 provides a
 deterministic planning engine, mock integrations, an Express API, and a React
@@ -48,7 +49,7 @@ are not active in Phase 1.
 - TypeScript 5.9
 - Express 5
 - PostgreSQL with Drizzle ORM and Drizzle Kit
-- React 19, Vite 7, Tailwind CSS, and shadcn/ui
+- React 19, Vite 8, Tailwind CSS, and shadcn/ui
 - TanStack Query and wouter
 - Zod and an OpenAPI-generated client
 - Vitest
