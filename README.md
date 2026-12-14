@@ -128,7 +128,7 @@ Terminal 1, API server on `PORT` (the example uses port 8080):
 pnpm --filter @workspace/api-server run dev
 ```
 
-Terminal 2, React dashboard (defaults to port 3000):
+Terminal 2, React dashboard (`WEB_PORT` defaults to 3000 and must differ from the API `PORT`):
 
 ```bash
 pnpm --filter @workspace/ghost-coach-web run dev
