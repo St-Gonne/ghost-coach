@@ -26,6 +26,13 @@ produces a primary plan, a materially different backup, and a shorter
 minimum-win option. The dashboard includes Today, Week, Activities, Routines,
 Locations, Settings, and Debug pages.
 
+Codex also prepared the [esbuild](https://github.com/St-Gonne/ghost-coach/pull/9)
+and [lockfile](https://github.com/St-Gonne/ghost-coach/pull/10) maintenance changes.
+
+See [license and usage](LICENSE.md) for the terms on the original code and
+documentation. Each web build includes the [shadcn/ui MIT notice](THIRD_PARTY_NOTICES.md)
+in `THIRD_PARTY_NOTICES.txt`.
+
 ## Phase 1 Mock Mode
 
 Set `MOCK_INTEGRATIONS=true` to use deterministic mock adapters for:
